@@ -1,0 +1,6 @@
+Model,Pearson_r,Norm_SD,MAE,RMSE,MSE_Skill_Pct
+1. Hybrid Mechanistic-GAMM,0.7909,1.1991,0.604,1.993,-9.7
+2. Random Forest (8-Stage Features),0.7132,1.031,0.677,2.09,-20.7
+3. XGBoost (8-Stage Features),0.8189,1.1956,0.587,1.86,4.4
+4. Unified Super-Ensemble,0.8129,1.0918,0.551,1.75,15.4
+5. Naive AR(1) Persistence,0.8116,1.2013,0.523,1.903,0
